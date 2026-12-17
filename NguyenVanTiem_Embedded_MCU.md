@@ -1,14 +1,14 @@
-# Nguyễn Văn Tiệm
+# Nguyen Van Tiem
 
 **Embedded Software Engineer**
 
-Hanoi, Vietnam - nguyentiem21101998@gmail.com - 0355 180 555
+Hanoi, Vietnam · nguyentiem21101998@gmail.com · 0355 180 555
 
 ---
 
 ## Professional Summary
 
-> **5+ years** of embedded system software development and IoT with US and European companies · Experienced in risk management, code review, and teamwork across multi-functional teams.
+> **5+ years** of experience in embedded systems and IoT software development with US and European companies. Experienced in risk management, code review, and cross-functional team collaboration.
 
 ---
 
@@ -16,21 +16,22 @@ Hanoi, Vietnam - nguyentiem21101998@gmail.com - 0355 180 555
 
 | Category | Details |
 |---|---|
-| **Languages** | C, C++, Python, Java, Kotlin, Bash, Makefile |
-| **Microcontrollers** | ESP32, STM32, Nordic nRF52, Silabs, Renesas, Toshiba, Abov, AVR |
-| **Wireless Tecnologies** | Bluetooth, OpenThread, Zigbee, Z-Wave, Sidewalk, Wi-Fi , Cellular |
-| **Protocol** | MQTT, WebSocket, HTTP, BLE, Matter over Thread, 2G, 4G follow 3GPP standard |
-| **Peripherals** | UART, I2C, SPI, ADC, DAC, DMA, Timer, PWM |
-| **ARM cortex** | Systick, NVIC, Trustzone, MPU |
-| **Embedded OS** | ZephyrOS, FreeRTOS |
-| **Coding Standard** | MISRA C |
-| **IDE** | Keil, IAR, Simplicity Studio 5, STM32CubeIDE, E2 Studio, Arduino IDE, Eclipse |
-| **Toolchain/Compiler** | GCC ARM, ESP-IDF, nRF Connect SDK |
-| **Build Tool** | Make, Ninja |
-| **Debuger** | IAR, STM32IDE, Ozone Debugger, Logic Analyzer |
-| **Version Control System** | Git (GitHub/GitLab), SVN, Jira, Docker, Linux, , Logic Analyzer |
-| **Algorithms & DS** | BFS, DFS, Backtracking, Heap, Stack, Queue, Tree, Trie, Priority Queue, Hash Map |
-| **Languages** | English (Reading technical docs, basic communication) |
+| **Programming Languages** | C, C++, Python, Java, Kotlin, Bash |
+| **Microcontrollers** | ESP32, STM32, Nordic nRF52, Silicon Labs, Renesas, Toshiba, ABOV, AVR |
+| **Wireless Technologies** | Bluetooth, OpenThread, Zigbee, Z-Wave, Sidewalk, Wi-Fi, Cellular |
+| **Protocols** | MQTT, WebSocket, HTTP, BLE, Matter over Thread, 2G/4G (3GPP standards) |
+| **Peripherals** | UART, I2C, SPI, CAN, ADC, DAC, DMA, Timer, PWM |
+| **ARM Cortex** | SysTick, NVIC, TrustZone, MPU |
+| **Embedded OS** | ZephyrOS, FreeRTOS, Linux |
+| **GUI & Middleware** | LVGL, LittleFS, FATFS, Edge Impulse (TinyML) |
+| **Coding Standards** | MISRA C |
+| **IDEs** | Keil, IAR, Simplicity Studio 5, STM32CubeIDE, e² studio, Arduino IDE, Eclipse |
+| **Toolchains / Compilers** | GCC ARM, ESP-IDF, nRF Connect SDK |
+| **Build Tools** | Make, Ninja, CMake |
+| **Debuggers** | IAR, STM32CubeIDE, Ozone Debugger, Logic Analyzer |
+| **VCS & Tools** | Git (GitHub/GitLab), SVN, Jira, Docker, Linux |
+| **Algorithms & Data Structures** | BFS, DFS, Backtracking, Heap, Stack, Queue, Tree, Trie, Priority Queue, Hash Map |
+| **Spoken Languages** | English (Reading technical documentation, basic communication) |
 
 ---
 
@@ -38,17 +39,20 @@ Hanoi, Vietnam - nguyentiem21101998@gmail.com - 0355 180 555
 
 ### FPT Software — Embedded Developer
 
-`04/2026 – present`
+`04/2026 – Present`
 
-**Project**: Developed firmware for a cellular modem management module in a smart meter, supporting both 2G and 4G network technologies.
+**Project:** Developed firmware for a cellular modem management module in a smart meter, supporting both 2G and 4G network technologies.
 
-- Implemented the modem FOTA (Firmware Over-The-Air) feature.
-- Implemented UART DMA using the linked-list DMA mode on the STM32H573.
-- Implemented the modem power control flow.
+**Role:** Tech Lead
+
 - Produced software design documentation based on system requirements, including software architecture, data flow diagrams, sequence diagrams, state machines, and detailed flowcharts for each state.
 - Proposed technical and algorithmic solutions and provided implementation guidance to team members.
 - Reviewed code written by team members and provided technical feedback.
-- Optimized RAM usage, including static RAM and stack memory, as well as Flash memory usage.
+- Optimized RAM usage (including static RAM and stack memory) as well as Flash memory usage.
+- Implemented automated code quality assurance pipelines on GitLab CI/CD, including static analysis and RAM/Flash KPI tracking.
+- Implemented the modem FOTA (Firmware Over-The-Air) feature.
+- Implemented UART DMA using the linked-list DMA mode on the STM32H573.
+- Implemented the modem power control flow.
 
 **Technical Environment**
 
@@ -56,30 +60,36 @@ Hanoi, Vietnam - nguyentiem21101998@gmail.com - 0355 180 555
 - **OS:** FreeRTOS
 - **Document Management System:** Confluence
 - **VCS:** GitLab, Jira
-- **Language:** C, C++, Python
-- **IDE/Debugger:** Keil-C
+- **Languages:** C, C++, Python
+- **IDE / Debugger:** Keil-C
 
 ### LGEDV — Main Embedded Developer
 
-`04/2025 – 04-2026`
+`04/2025 – 04/2026`
 
-**Project:** Washing machine firmware for wash-only, wash towel, and wash & dry (Heat pump) models.
+**Project:** Washing machine firmware for wash-only, towel-wash, wash & dry (Heat Pump), and rotary LCD knob display models.
 
-- Analyzed legacy code flows and designed new logic ensuring backward compatibility
-- Analyzed Black Box, verify that the product met all functional requirements and operated in accordance with the Software Requirements Specification (SRS).
+**Role:** Developer
+
+- Designed and implemented embedded GUI screens on a 240×320 TFT LCD display using LVGL for the rotary knob HMI, covering wash cycle (course) selection lists, cycle option configuration menus, and system settings (multi-language support), ensuring smooth navigation and efficient RAM/Flash utilization.
+- Analyzed legacy code flows and designed new logic ensuring backward compatibility.
+- Performed Black Box analysis to verify that the product met all functional requirements and operated in accordance with the Software Requirements Specification (SRS).
 - Implemented a PWM timer-based audio playback module to generate notification melodies according to the Product Requirements Document (PRD), and developed drum light effects with configurable brightness levels.
-- Developed an anti-vibration control algorithm for a washing machine during high-speed spin cycles using the BMI320 inertial sensor to detect and mitigate excessive vibration.
-- Stored user configuration data in EEPROM; synchronized machine status to server
-- Wrote and executed test cases before handover to SQE team
-- Fixed bugs in legacy firmware versions; reviewed code for team members
+- Developed an anti-vibration control algorithm for high-speed spin cycles using the BMI320 inertial sensor to detect and mitigate excessive vibration.
+- Implemented automated testing and verified safety protection features (defense logic).
+- Supported the QE team during testing and verification.
+- Stored user configuration data in EEPROM and synchronized machine status to the server.
+- Wrote and executed test cases before handover to the SQE team.
+- Fixed bugs in legacy firmware versions and reviewed code for team members.
 
 **Technical Environment**
 
-- **MCU:** Abov, Toshiba, Renesas MCUs
-- **Document Management System:** colab
+- **MCUs:** ABOV, Toshiba, Renesas
+- **GUI Library:** LVGL
+- **Document Management System:** Colab
 - **VCS:** SVN, GitLab, Jira
-- **Language:** C, Python
-- **IDE/Debugger:** IAR, E2 Studio
+- **Languages:** C, Python
+- **IDE / Debugger:** IAR, e² studio
 
 ### FPT Software — Embedded Developer
 
@@ -87,22 +97,24 @@ Hanoi, Vietnam - nguyentiem21101998@gmail.com - 0355 180 555
 
 **Project:** Garage door with BLE, Wi-Fi & Matter wireless integration (ZephyrOS, nRF platform).
 
-- Defined device tree for custom board; performed board bring-up from schematics
-- Implemented OTA via BLE with custom external flash; OTA for motherboard via BLE & UART
-- Implemented ECDH security to establish secure BLE channel; designed BLE message protocol
-- Integrated FAT & LittleFS for user/door config/log management
-- Ported Matter Door Lock & Window Covering profiles; launched Matter Hub on Raspberry Pi 4
+**Role:** Main Developer
+
+- Defined device tree for custom board and performed board bring-up from schematics.
+- Implemented OTA via BLE with custom external flash, and OTA for the motherboard via BLE & UART.
+- Implemented ECDH security to establish a secure BLE channel and designed the BLE message protocol.
+- Integrated FAT & LittleFS for user, door configuration, and log management.
+- Ported Matter Door Lock & Window Covering profiles; launched Matter Hub on Raspberry Pi 4.
 - Developed the RX8130CE RTC (I²C) driver and implemented a time-based scheduling engine to execute scheduled actions, such as automatic door opening and closing at predefined times.
 - Integrated the NINA-W132 Wi-Fi module and implemented MQTT communication with AWS IoT Core for secure remote device monitoring and control.
-- Optimized RAM/Flash usage; tuned mutex, queue, and buffer performance
+- Optimized RAM/Flash usage; tuned mutex, queue, and buffer performance.
 
 **Technical Environment**
 
-- **Language:** C, C++, Python, Bash, Makefile
+- **Languages:** C, C++, Python, Bash, Makefile
 - **OS:** ZephyrOS
 - **Connectivity:** BLE, Matter, Wi-Fi
-- **Platforms and services:** Docker, RPi, AWS IoT Core
-- **Tools:** Jira, Git, nRF Connect, Ozone debugger
+- **Platforms & Services:** Docker, Raspberry Pi, AWS IoT Core
+- **Tools:** Jira, Git, nRF Connect, Ozone Debugger
 
 ### FPT Software — Embedded Engineer (R&D)
 
@@ -110,14 +122,14 @@ Hanoi, Vietnam - nguyentiem21101998@gmail.com - 0355 180 555
 
 **Focus:** Nordic SDK, Zigbee, Sidewalk, Matter over Thread
 
-- Studied Nordic SDK; implemented Zigbee switch/light cluster on dev board
-- Prototyped Matter Door Lock on Silicon Labs; launched Matter Hub on RPi & laptop
-- Built bootloader and launched Linux on BeagleBone
-- Upgraded SDK and fixed issues in existing door lock project
+- Studied Nordic SDK and implemented Zigbee switch/light clusters on a development board.
+- Prototyped Matter Door Lock on Silicon Labs; launched Matter Hub on Raspberry Pi and laptop.
+- Built bootloader and launched Linux on BeagleBone.
+- Upgraded SDK and fixed issues in an existing door lock project.
 
 **Technical Environment**
 
-- **Language:** C, C++
+- **Languages:** C, C++
 - **Connectivity:** Zigbee, Sidewalk, Matter/Thread
 - **Tools:** Simplicity Studio, Docker, GitHub
 
@@ -127,13 +139,15 @@ Hanoi, Vietnam - nguyentiem21101998@gmail.com - 0355 180 555
 
 **Project:** Door Lock with Z-Wave wireless technology.
 
-- Analyzed and optimized device power consumption
-- Mapped Z-Wave command classes to TLV format for customer integration
-- Set up Z-sniffer and self-test tools for Z-Wave certification process
+**Role:** Developer
+
+- Analyzed and optimized device power consumption.
+- Mapped Z-Wave command classes to TLV format for customer integration.
+- Set up Z-Sniffer and self-test tools for the Z-Wave certification process.
 
 **Technical Environment**
 
-- **Language:** C, Python
+- **Languages:** C, Python
 - **Connectivity:** Z-Wave
 - **OS:** RTOS
 - **Tools:** Simplicity Studio, Ozone, Logic Analyzer
@@ -144,57 +158,63 @@ Hanoi, Vietnam - nguyentiem21101998@gmail.com - 0355 180 555
 
 **Projects:** Samsung app maintenance, PDF reader app, automated testing app.
 
-- Maintained Samsung production applications
-- Developed a full-featured PDF reader application
-- Built an automated testing Android application
+**Role:** Developer
+
+- Maintained Samsung production applications.
+- Developed a full-featured PDF reader application.
+- Built an automated testing Android application.
 
 **Technical Environment**
 
-- **Language:** Java, Kotlin
+- **Languages:** Java, Kotlin
 - **Platform:** Android SDK (Activity, Fragment, Service, BroadcastReceiver)
-- **Libraries and tools:** RxJava, SQLite, Design Patterns
+- **Libraries & Tools:** RxJava, SQLite, Design Patterns
 
 ---
 
 ## Personal Projects
 
+### ESP32 Navigation Hub
+
+Designed and developed a map-based embedded navigation display application on the ESP32 platform driving a 2.8-inch ST7789 TFT LCD (280×320) with LVGL 9.1. Built an interactive multi-screen GUI—including Home, Settings, and real-time Map/Navigation screens—with smooth screen transitions and responsive display rendering, and implemented a BLE Nordic UART Service (NUS) communication module for bidirectional data synchronization and control with a companion smartphone app.
+
+### Smart Desk Clock — nRF52840
+
+Designed and developed a smart desk clock product built on the Nordic nRF52840 MCU paired with a 240×240 circular GC9A01 TFT display. Architected and implemented a custom round-display GUI using LVGL featuring Home (time/status dashboard) and Settings screens tailored for circular ergonomics, and engineered a BLE communication module to automatically synchronize real-time clock data and calendar/event notifications from a paired smartphone.
+
 ### Secure Bootloader & DFU — STM32
 
 Designed and implemented a secure bootloader for the STM32F103 using ECDSA with the NIST P-256 curve for firmware signing and signature verification, a dual-bank firmware update mechanism, and power-loss protection to ensure secure and reliable firmware updates.
 
-### Cryto library
+### Crypto Library
 
 Designed and implemented optimized cryptographic libraries for the STM32F103, including ECDSA over NIST P-256, X25519-based ECDH key agreement, and AES-128-GCM authenticated encryption, with a strong focus on execution speed, Flash footprint, and memory efficiency.
 
-### Apply Edge AI on ESP32
+### Edge AI on ESP32
 
 Developed an embedded TinyML application on the ESP32 using Edge Impulse to train, deploy, and run a machine learning model locally for motion classification based on MPU6050 IMU sensor data. Collected and labeled motion datasets, trained and optimized the model, and implemented real-time inference to classify left, right, up, down, and circular gestures.
 
 ### Keypad Driver — STM32U585
 
-IQS7222B touch scanning + TCA8418 button LEDs via I2C
+Implemented IQS7222B touch scanning and TCA8418 button LED control via I2C.
 
 ### Sensor Drivers via I2C
 
-MPU6050, LIS2, HTS221, LPS22; DMA peripheral communication on STM32F411
+Developed drivers for MPU6050, LIS2, HTS221, and LPS22 with DMA peripheral communication on the STM32F411.
 
 ### OTA via BLE — nRF52840
 
-Bluetooth OTA using internal and external flash
-
-### LCD G9A01 Driver
-
-SPI driver implementation for STM32H532
+Implemented Bluetooth OTA firmware updates using internal and external flash.
 
 ### NOR Flash Winbond 25Q64
 
-External flash driver via SPI for STM32H532
+Implemented an external flash driver via SPI for the STM32H532.
 
 ---
 
 ## Education
 
-**B.Eng. Computer Engineering** — 2016–2021
+**B.Eng. in Computer Engineering** — 2016–2021
 
 Hanoi University of Science and Technology (HUST), Vietnam
 
